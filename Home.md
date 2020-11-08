@@ -19,7 +19,7 @@ Simply add the component to a GameObject, configure the inspector, and then call
 
 # Author / License
 
-This is all created by Lucas Sarkadi.
+This is all entirely by Lucas Sarkadi.
 
 It's under a Creative Commons Zero v1.0 Universal licence, meaning it's free to use in any project with no need to ask permission or credits the author.
 
